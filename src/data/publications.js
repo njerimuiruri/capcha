@@ -119,6 +119,29 @@ export const publications = [
   {
     id: "p6",
     category: "policy",
+    title:
+      "Dengue Fever: Diagnostic Gaps and Opportunities for Acute Non-Malarial Febrile Illnesses",
+    authors: ["CAPCHA Research Team"],
+    year: 2026,
+    journal: "CAPCHA Evidence Brief",
+    volume: "Issue 6",
+    tags: [
+      "Dengue",
+      "Febrile Illness",
+      "Diagnostics",
+      "Health Systems",
+      "Kenya",
+    ],
+    abstract:
+      "Drawing on Dr. Jack Ogony's presentation at the CAPCHA Spotlight Webinar Series, this brief shows how climate change is expanding the reach of dengue and why many non-malarial fevers go undiagnosed. A study of 380 febrile children in Kisumu and Busia Counties, Kenya, found dengue in nearly a quarter and malaria-dengue co-infection in about one in five, while frontline facilities lack dengue tests and rely on antibiotics and antimalarials. It calls for combined malaria-dengue point-of-care tests, updated fever management guidelines and surveillance linked to climate data.",
+    image: "/img/dengue-evidence-brief-6.jpg",
+    dateAdded: "2026-12-11",
+    pdfUrl: "/document/CAPCHAEvidencebriefNo.6(1).pdf",
+    doiUrl: null,
+  },
+  {
+    id: "p6",
+    category: "policy",
     title: "2026 Climate and Health Policy Priorities for Kenya",
     authors: [
       "Ann S.W. Irungu",
@@ -364,6 +387,29 @@ export const publications = [
     image: "/img/wealthfromwaste.jpg",
     dateAdded: "2026-11-17",
     pdfUrl: "/document/blogpost1.pdf",
+    doiUrl: null,
+  },
+  {
+    id: "cs8",
+    category: "case-study",
+    title:
+      "Beyond the Numbers: What Nigeria's Youth Climate-Health Engagement Revealed",
+    authors: ["Anwuli Peter", "Ann Irungu", "Virginia Wamboi", "Maria Nailantei"],
+    year: 2026,
+    journal: "CAPCHA Case Study Collection",
+    volume: "Blog Post",
+    tags: [
+      "Youth Engagement",
+      "Climate-Health Policy",
+      "Nigeria",
+      "Inclusion",
+      "Green Print Manifesto",
+    ],
+    abstract:
+      "More than 350 young people gathered in Abuja for Nigeria Health Watch's Future of Health Youth Pre-Conference 2024, themed \"Amplifying Youth Voices for Climate Health Actions\". Most participants reported a better understanding of how climate change affects health, and the #Youths4ClimateActionsNG campaign passed 40,000 social media impressions, but women made up only about a third of the radio audience. The experience shows that reach is not the same as inclusion, and that youth recommendations such as the Green Print Manifesto need follow-up to turn into community action, research and policy.",
+    image: "/img/youth-preconference-nigeria.jpg",
+    dateAdded: "2026-12-11",
+    pdfUrl: "/document/ClimateChangePre-ConferenceAnwuliPeter.pdf",
     doiUrl: null,
   },
 ];
